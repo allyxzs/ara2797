@@ -1,0 +1,18 @@
+# ARA 2797 — Wildlife Chronicler · Frogs & Toads
+node_modules/
+
+# Local chronicle data and exports
+*.local.json
+exports/
+data/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
